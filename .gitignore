@@ -30,9 +30,10 @@ _autosave-*
 
 # 設計データ、ライブラリ、3Dモデル、Gerber、ドリル、部品表は管理対象
 
-# Keep the published PDFs and board renders.
+# Keep the published PDFs, board renders and 3D model.
 /output/*
 !/output/schematic.pdf
 !/output/layout.pdf
 !/output/top.png
 !/output/bottom.png
+!/output/board.glb

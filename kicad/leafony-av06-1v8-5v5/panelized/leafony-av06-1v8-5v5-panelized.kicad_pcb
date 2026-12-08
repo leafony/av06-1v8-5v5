@@ -1193,6 +1193,17 @@
 			)
 			(uuid "b5e6e71d-3ed8-47bd-b968-06f2e72f997b")
 		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Leafony:CN_F29"
 		(layer "F.Cu")
@@ -2208,6 +2219,17 @@
 				(prefer_zone_connections yes)
 			)
 			(uuid "c420ab1b-2061-4e39-9f67-da18d5fd157e")
+		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
 		)
 	)
 	(footprint "Fiducial:Fiducial_0.75mm_Mask2.25mm"
@@ -4054,6 +4076,17 @@
 			)
 			(uuid "3412948c-a2d9-4e1f-8e3c-d54dd292860a")
 		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Leafony:LEAFONY_LOGO"
 		(layer "F.Cu")
@@ -5775,6 +5808,17 @@
 				(prefer_zone_connections yes)
 			)
 			(uuid "1b4a7e9a-d38e-441d-9dbf-e1e7c8d2663b")
+		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
 		)
 	)
 	(footprint "Fiducial:Fiducial_0.75mm_Mask2.25mm"
@@ -7974,6 +8018,17 @@
 			)
 			(uuid "c132a8ad-ac56-4fef-b105-caaf4027fc95")
 		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Fiducial:Fiducial_0.75mm_Mask2.25mm"
 		(layer "F.Cu")
@@ -9112,6 +9167,17 @@
 				(prefer_zone_connections yes)
 			)
 			(uuid "ebfe38d9-8fc2-464e-bc6e-cdae231f98ef")
+		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
 		)
 	)
 	(footprint "Leafony:LEAFONY_LOGO"
@@ -10481,6 +10547,17 @@
 				(prefer_zone_connections yes)
 			)
 			(uuid "7c7c1928-91a2-462b-92ef-16b4f1265f7a")
+		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
 		)
 	)
 	(footprint "Leafony:LEAFONY_LOGO"
@@ -12204,6 +12281,17 @@
 			)
 			(uuid "9d5b00bc-9abe-4d4e-aa9a-a55635142a41")
 		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Leafony:LEAFONY_LOGO"
 		(layer "F.Cu")
@@ -13926,6 +14014,17 @@
 			)
 			(uuid "5f109e03-7c12-44bc-ab98-cc048c28e622")
 		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Leafony:CN_F29"
 		(layer "F.Cu")
@@ -14941,6 +15040,17 @@
 				(prefer_zone_connections yes)
 			)
 			(uuid "176e6475-36b8-4956-848c-c40a5c8ca5e1")
+		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
 		)
 	)
 	(footprint "Fiducial:Fiducial_0.75mm_Mask2.25mm"
@@ -16081,6 +16191,17 @@
 			)
 			(uuid "1042bb00-0733-4a10-9ca2-dfbb1377ff3d")
 		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Leafony:CN_F29"
 		(layer "F.Cu")
@@ -17096,6 +17217,17 @@
 				(prefer_zone_connections yes)
 			)
 			(uuid "de278268-b59a-438f-977e-0b6dc9cdf6c7")
+		)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
 		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"

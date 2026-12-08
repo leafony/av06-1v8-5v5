@@ -1170,6 +1170,17 @@
 			(uuid "a8dd5778-8ea0-455e-8ca3-5dc1848d58fa")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Leafony:LEAFONY_LOGO"
 		(layer "F.Cu")
